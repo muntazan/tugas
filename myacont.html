@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#263143",
+                    "on-background": "#111c2d",
+                    "inverse-primary": "#abc7ff",
+                    "on-surface-variant": "#424751",
+                    "primary-fixed-dim": "#abc7ff",
+                    "on-secondary-container": "#794f10",
+                    "on-primary-fixed-variant": "#00458f",
+                    "surface-bright": "#f9f9ff",
+                    "on-secondary-fixed": "#2a1700",
+                    "tertiary-fixed": "#93f2f2",
+                    "primary": "#00346f",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#cfdaf2",
+                    "outline-variant": "#c2c6d3",
+                    "surface": "#f9f9ff",
+                    "on-secondary-fixed-variant": "#653e00",
+                    "surface-tint": "#255dad",
+                    "primary-fixed": "#d7e2ff",
+                    "primary-container": "#004a99",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#005555",
+                    "inverse-on-surface": "#ecf1ff",
+                    "surface-variant": "#d8e3fb",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#6ccbcb",
+                    "secondary-fixed": "#ffddb7",
+                    "secondary": "#815516",
+                    "surface-container-high": "#dee8ff",
+                    "outline": "#737783",
+                    "surface-container-highest": "#d8e3fb",
+                    "on-tertiary-fixed": "#002020",
+                    "on-primary-fixed": "#001b3f",
+                    "tertiary-fixed-dim": "#76d6d5",
+                    "surface-container-low": "#f0f3ff",
+                    "secondary-container": "#ffc47b",
+                    "on-tertiary-fixed-variant": "#004f4f",
+                    "on-surface": "#111c2d",
+                    "background": "#f9f9ff",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#f6bc73",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#9bbdff",
+                    "tertiary": "#003c3c",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container": "#e7eeff",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max": "1280px",
+                    "margin-desktop": "40px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "headline-xl": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .sasak-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='%2300346f' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-100 dark:border-slate-800 shadow-sm shadow-blue-900/5 sticky top-0 z-50">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-blue-900 dark:text-blue-500">Lokal Brend</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-slate-500 dark:text-slate-400 font-medium font-plus-jakarta text-sm tracking-tight hover:text-blue-700 dark:hover:text-blue-300 transition-all duration-200" href="#">Beranda</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-plus-jakarta text-sm tracking-tight hover:text-blue-700 dark:hover:text-blue-300 transition-all duration-200" href="#">Marketplace</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-plus-jakarta text-sm tracking-tight hover:text-blue-700 dark:hover:text-blue-300 transition-all duration-200" href="#">Keranjang</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-plus-jakarta text-sm tracking-tight hover:text-blue-700 dark:hover:text-blue-300 transition-all duration-200" href="#">Payment</a>
+<a class="text-slate-500 dark:text-slate-400 font-medium font-plus-jakarta text-sm tracking-tight hover:text-blue-700 dark:hover:text-blue-300 transition-all duration-200" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform text-blue-900 dark:text-blue-400">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow max-w-7xl w-full mx-auto px-6 py-10 sasak-pattern">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Sidebar Navigation -->
+<aside class="md:col-span-3 space-y-6">
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant shadow-sm">
+<div class="flex flex-col items-center text-center mb-8">
+<div class="w-24 h-24 rounded-full overflow-hidden border-4 border-primary-fixed mb-4">
+<img alt="Ahmad Rizky" class="w-full h-full object-cover" data-alt="Professional headshot of a young Indonesian man with a friendly expression, soft studio lighting, clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZd37b-_Utz-MdfRw7kfowEE71Uyj-rpEi86wTuXw9D0eJSvw0_1gDe5XiOjEiZu-0WtCnRtrYbsUVo-NTo0seXfOH3nXFMayi4DDal0PTPMSSzbmmYJh6hKPT9gZPM9W6NxBrytphFcANdTthxMyKaWl2Jp8c8iVsJGCkSlGcD9Jwtss_MkUv1u9BehPjvRL0H7qzzzEJ-RzRUKUXXzPuRbaQ7OtoLyDDbQgf_Tm420ZwVslrJhxbKOep5r6qFTa6NgRgS06Ec04"/>
+</div>
+<h2 class="text-headline-md font-headline-md text-primary">Ahmad Rizky</h2>
+<p class="text-label-md font-label-md text-outline">Verified Buyer</p>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary-container rounded-lg font-semibold transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span>Profile</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span>Addresses</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">loyalty</span>
+<span>Loyalty Points</span>
+</a>
+<div class="pt-4 mt-4 border-t border-outline-variant">
+<a class="flex items-center gap-3 px-4 py-3 text-error hover:bg-error-container/20 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>Sign Out</span>
+</a>
+</div>
+</nav>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="md:col-span-9 space-y-8">
+<!-- Top Row: Points & Status -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Loyalty Card -->
+<div class="relative overflow-hidden bg-primary p-8 rounded-xl text-on-primary shadow-lg shadow-primary/20">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl">workspace_premium</span>
+</div>
+<div class="relative z-10">
+<p class="text-label-md font-label-md opacity-80 mb-2">CURRENT BALANCE</p>
+<h3 class="text-headline-xl font-headline-xl mb-6">2,450 Points</h3>
+<div class="flex items-center gap-4">
+<div class="bg-secondary-container text-on-secondary-container px-4 py-1 rounded-full text-label-md font-label-md flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">stars</span>
+                                    GOLD STATUS
+                                </div>
+<p class="text-label-md">Next Tier: 3,000 pts</p>
+</div>
+</div>
+<!-- Subtle Pattern Decoration -->
+<div class="absolute bottom-0 left-0 w-full h-1 bg-secondary-container"></div>
+</div>
+<!-- Quick Stats Bento -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white p-6 rounded-xl border border-outline-variant flex flex-col justify-between">
+<span class="material-symbols-outlined text-primary mb-2">package_2</span>
+<div>
+<p class="text-label-md text-outline">Active Orders</p>
+<p class="text-headline-md text-primary">02</p>
+</div>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline-variant flex flex-col justify-between">
+<span class="material-symbols-outlined text-primary mb-2">favorite</span>
+<div>
+<p class="text-label-md text-outline">Saved Items</p>
+<p class="text-headline-md text-primary">14</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Orders -->
+<section>
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-headline-md font-headline-md text-on-background">Recent Orders</h3>
+<a class="text-primary font-semibold text-sm hover:underline" href="#">View All</a>
+</div>
+<div class="bg-white rounded-xl border border-outline-variant overflow-hidden">
+<div class="p-6 border-b border-outline-variant flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-lg bg-surface-container overflow-hidden">
+<img alt="Premium Tenun Sasak" class="w-full h-full object-cover" data-alt="Intricate blue and white traditional Sasak hand-woven textile with geometric patterns, high-quality fabric texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf4hsOMnL5vEsuzcNsqdpOyuoxkHTSZcOnuCS5SDqDEEnbraEQjEepZdmquXvds7NXF7farRTSrWroQRnjGMKEYYRej3-I1srG3gyZ_ZfulC2fIGeTe03zYAbazuUk7zSkj1NRjel3qS6Acb1QJf2ggnIHZHSUjAsBiacBoYXmaPLL08Cl0XaeQI1VTAJSJZ7Z7XAqrCBQ3E1TMDX8SwsGST09xi5NCg2zUXidDqqFUZ1695Hc8OhoPA8kUl6PROpoaO4NvAyriws"/>
+</div>
+<div>
+<h4 class="font-bold text-on-background">Premium Tenun Sasak - Blue Indigo</h4>
+<p class="text-sm text-outline">Order #LB-2024-8891</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="text-right">
+<p class="text-label-md font-label-md text-primary">Rp 1.250.000</p>
+<span class="text-xs text-outline">24 Oct 2024</span>
+</div>
+<div class="bg-tertiary-container/10 text-tertiary px-3 py-1 rounded-full text-xs font-bold border border-tertiary-container/20">
+                                    Shipped
+                                </div>
+</div>
+</div>
+<div class="p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-lg bg-surface-container overflow-hidden">
+<img alt="Senggigi Heritage Pottery" class="w-full h-full object-cover" data-alt="Handcrafted earthenware pottery with traditional Lombok clay designs, rustic and elegant finish, warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjBoZAMm90L57N3g73OJsZBwa0-Yl-rb3dDKrS0HRsLRqOCPKzGE8_ti76SPeUgyieJ341lHDehSQZFd1S6qm9lkJf9EO7U8EPdl9av1gjMGs5KvY1KUW2-o7fKkkiuVMjUT0DKfOUYsHZl1GI_7LeJRtRtySX98rSH_hDNKMZeum3gUgt0w6hAC_I3HgWHuTvGqT5NA_UGFDZZW09CuLud6dQaUk2aemOT6MOC1QVTJgTXnATcC-TT7j0Yf5Gk1_uvPq65XIEwY8"/>
+</div>
+<div>
+<h4 class="font-bold text-on-background">Senggigi Heritage Pottery</h4>
+<p class="text-sm text-outline">Order #LB-2024-8742</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="text-right">
+<p class="text-label-md font-label-md text-primary">Rp 450.000</p>
+<span class="text-xs text-outline">12 Oct 2024</span>
+</div>
+<div class="bg-surface-container text-on-surface-variant px-3 py-1 rounded-full text-xs font-bold">
+                                    Delivered
+                                </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Saved Addresses -->
+<section>
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-headline-md font-headline-md text-on-background">Saved Addresses</h3>
+<button class="flex items-center gap-1 text-primary font-semibold text-sm hover:underline">
+<span class="material-symbols-outlined text-sm">add</span> Add New
+                        </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-white p-6 rounded-xl border-2 border-primary-container/30 relative">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">home</span>
+<span class="font-bold text-on-background">Home</span>
+<span class="bg-primary-container text-on-primary-container text-[10px] px-2 py-0.5 rounded font-bold uppercase">Main</span>
+</div>
+<button class="text-outline hover:text-primary"><span class="material-symbols-outlined">edit</span></button>
+</div>
+<p class="text-sm text-on-surface-variant mb-1">Ahmad Rizky (+62 812-3456-7890)</p>
+<p class="text-sm text-outline">Jl. Raya Senggigi No. 45, Batu Layar, Kabupaten Lombok Barat, Nusa Tenggara Barat, 83355</p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-outline-variant hover:border-primary-container transition-colors group">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">business</span>
+<span class="font-bold text-on-background">Office</span>
+</div>
+<button class="text-outline hover:text-primary"><span class="material-symbols-outlined">edit</span></button>
+</div>
+<p class="text-sm text-on-surface-variant mb-1">Ahmad Rizky (Lokal Brend HQ)</p>
+<p class="text-sm text-outline">Grand Mataram Business Park Block C-12, Mataram City, NTB, 83121</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 w-full gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="text-lg font-bold text-blue-900 dark:text-blue-500">Lokal Brend</div>
+<p class="font-plus-jakarta text-xs text-slate-500 dark:text-slate-400">© 2024 Lokal Brend. Bridging Lombok's Heritage to the World.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-plus-jakarta text-xs text-slate-500 hover:text-blue-800 underline transition-all" href="#">Privacy Policy</a>
+<a class="font-plus-jakarta text-xs text-slate-500 hover:text-blue-800 underline transition-all" href="#">Terms of Service</a>
+<a class="font-plus-jakarta text-xs text-slate-500 hover:text-blue-800 underline transition-all" href="#">UMKM Partner</a>
+<a class="font-plus-jakarta text-xs text-slate-500 hover:text-blue-800 underline transition-all" href="#">Help Center</a>
+</div>
+</div>
+</footer>
+</body></html>

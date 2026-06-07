@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tenun-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l15 30H15L30 0zM0 30l15 15v-30L0 30zm60 0l-15 15v-30L60 30zM30 60l-15-30h30L30 60z' fill='%2300346f' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f9f9ff",
+                        "primary": "#00346f",
+                        "tertiary": "#003c3c",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#76d6d5",
+                        "tertiary-fixed": "#93f2f2",
+                        "surface-container": "#e7eeff",
+                        "inverse-on-surface": "#ecf1ff",
+                        "primary-fixed": "#d7e2ff",
+                        "on-secondary-fixed": "#2a1700",
+                        "on-tertiary-container": "#6ccbcb",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#f6bc73",
+                        "on-secondary-fixed-variant": "#653e00",
+                        "on-tertiary-fixed-variant": "#004f4f",
+                        "secondary-container": "#ffc47b",
+                        "surface-container-high": "#dee8ff",
+                        "primary-fixed-dim": "#abc7ff",
+                        "on-tertiary-fixed": "#002020",
+                        "secondary": "#815516",
+                        "outline-variant": "#c2c6d3",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#255dad",
+                        "on-primary-container": "#9bbdff",
+                        "surface-bright": "#f9f9ff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#00458f",
+                        "on-secondary-container": "#794f10",
+                        "secondary-fixed": "#ffddb7",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-variant": "#d8e3fb",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001b3f",
+                        "outline": "#737783",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#005555",
+                        "primary-container": "#004a99",
+                        "surface-dim": "#cfdaf2",
+                        "inverse-surface": "#263143",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#111c2d",
+                        "on-background": "#111c2d",
+                        "inverse-primary": "#abc7ff",
+                        "error-container": "#ffdad6",
+                        "background": "#f9f9ff",
+                        "on-surface-variant": "#424751",
+                        "surface-container-highest": "#d8e3fb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-xl": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface font-body-md text-on-background min-h-screen pb-24 tenun-pattern">
+<!-- TopAppBar -->
+<header class="bg-white/90 backdrop-blur-md font-['Plus_Jakarta_Sans'] antialiased docked full-width top-0 z-50 border-b border-slate-100 shadow-sm shadow-blue-900/5">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-7xl mx-auto">
+<div class="text-xl font-extrabold tracking-tight text-blue-900">Lokal Brend</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-slate-500 hover:text-blue-800 transition-colors duration-200 font-label-md text-label-md" href="#">Beranda</a>
+<a class="text-slate-500 hover:text-blue-800 transition-colors duration-200 font-label-md text-label-md" href="#">Marketplace</a>
+<a class="text-slate-500 hover:text-blue-800 transition-colors duration-200 font-label-md text-label-md" href="#">Keranjang</a>
+<a class="text-blue-900 font-semibold font-label-md text-label-md" href="#">Payment</a>
+<a class="text-slate-500 hover:text-blue-800 transition-colors duration-200 font-label-md text-label-md" href="#">About</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-blue-900 active:scale-95 transition-transform duration-150">notifications</button>
+<button class="material-symbols-outlined text-blue-900 active:scale-95 transition-transform duration-150">person</button>
+</div>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Payment Details -->
+<div class="lg:col-span-7 space-y-6">
+<!-- Status Header -->
+<section class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<h1 class="text-headline-md font-headline-md text-primary">Selesaikan Pembayaran</h1>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-md font-label-md">Menunggu Pembayaran</span>
+</div>
+<p class="text-on-surface-variant text-body-md">Mohon selesaikan pembayaran Anda sebelum waktu habis untuk menghindari pembatalan otomatis.</p>
+<div class="mt-4 flex items-center gap-3 p-3 bg-surface-container rounded-lg border border-primary/10">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<div class="flex flex-col">
+<span class="text-label-md text-on-surface-variant uppercase tracking-tighter">Batas Waktu</span>
+<span class="font-bold text-primary text-body-lg">23 : 59 : 42</span>
+</div>
+</div>
+</section>
+<!-- QRIS Section -->
+<section class="bg-white rounded-xl border border-slate-100 shadow-sm overflow-hidden">
+<div class="p-6 border-b border-slate-100 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">qr_code_2</span>
+<h2 class="text-headline-md font-headline-md text-primary">QRIS</h2>
+</div>
+<img alt="QRIS Logo" class="h-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6R0rtjxq11ezw5_4kjSBhzKygxYw6JndQGTLMxejtTkGdRzIeff6MXG3ey1uTwA2Nc-YMg_kuM4mUMdSFJWvE7bsgby5vyo8MWxIYFWb_-gt69ErLjXI50tvIps19ULFdeBr1zo5cqX9gNH2LLh-deXo1U9z3K5cMNgPtGvEMHZbTwi3bY-8IyyAcfcxfAyx5U_iN2brVEy5EPrFdSxqOTmS_t4X3y5BDN9x86WlZtXaiGajVsoG2daaBVOW6W5MRkKh6WKYnrq4"/>
+</div>
+<div class="p-8 flex flex-col items-center justify-center bg-slate-50/50">
+<div class="bg-white p-4 rounded-2xl shadow-lg border border-slate-200">
+<img alt="QRIS Code for Payment" class="w-60 h-60" data-alt="Digital QR code for payment processing with QRIS logo in the center, high contrast black and white patterns." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAi6VXHGaU5Evu8DMnNeNvl3_WdHNn6gKq_eJlXKx7KJZCLwybSnOP1diTF5tC8V2V73qfAvGWv5W6kjTGYT4GSCnXvphqmz4YOROs9jW7VglhCYn0lppSonbiF5yzSfwEc-TY3pnebsw8G6vHxv5oDpdhe1uyeQISZwPZxsBUwc50Z0F3OMsLHL2N1No5Y6Z5L2UtxhCI9XI_ba3sFZxLeb9FChV-U5r9V2VMjkFXsAd08baOkca00fGVQOjQFisoT7AMYNILfe0"/>
+</div>
+<p class="mt-6 text-on-surface-variant text-center max-w-xs text-body-md">
+                            Scan QR Code di atas menggunakan aplikasi e-wallet atau perbankan Anda (GoPay, OVO, ShopeePay, Dana, LinkAja, dll).
+                        </p>
+</div>
+<div class="p-6 bg-white space-y-4">
+<h3 class="font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">info</span>
+                            Instruksi Pembayaran
+                        </h3>
+<ol class="space-y-3 text-on-surface-variant text-body-md list-decimal pl-5">
+<li>Buka aplikasi pembayaran pilihan Anda.</li>
+<li>Pilih menu <span class="font-semibold text-primary">Scan / Bayar</span>.</li>
+<li>Arahkan kamera ke QR Code di atas.</li>
+<li>Pastikan nominal yang muncul adalah <span class="font-bold text-primary">Rp 458.000</span>.</li>
+<li>Masukkan PIN atau selesaikan verifikasi keamanan.</li>
+<li>Pembayaran Anda akan terdeteksi otomatis dalam <span class="italic">30 detik</span>.</li>
+</ol>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary -->
+<div class="lg:col-span-5 space-y-6">
+<section class="bg-white rounded-xl border border-slate-100 shadow-sm sticky top-24">
+<div class="p-6 border-b border-slate-100">
+<h2 class="text-headline-md font-headline-md text-primary">Ringkasan Pesanan</h2>
+<span class="text-label-md text-on-surface-variant">ID Pesanan: #LB-9928172</span>
+</div>
+<div class="p-6 space-y-4">
+<!-- Product Item -->
+<div class="flex gap-4 items-center">
+<div class="w-16 h-16 rounded-lg bg-surface-container overflow-hidden flex-shrink-0">
+<img alt="Sasak Handwoven Fabric" class="w-full h-full object-cover" data-alt="Close-up of a traditional Lombok Sasak handwoven fabric called Tenun with intricate geometric patterns in indigo and gold." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBToJ2ndx6vFHUbtuBOLAhC-As3e0z_7VLZx3qVKo907dXr4Sgz1z1MmvKSQ9J07yvuW4-YGYFph24LWyESWg5kYAcwWmEq7kWKhEmMTNvNCue8zdBGusLmBzMScQBgumKx2-_iWRyUatkT6_gfsMWj5gHoTOjFw0FNhJzyDNsV1xSSn68KCgyffiI8R7ffAr60Ne7_LbFzhCXz72PmDjUKxd3yE3_nW-9W9fEBdIWLXRQOklVhSrU2705AB1aDNA2HAaxx5lRzoIo"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-primary line-clamp-1">Kain Tenun Sasak Indigo</h4>
+<p class="text-label-md text-on-surface-variant">1 x Rp 420.000</p>
+</div>
+</div>
+<div class="flex gap-4 items-center">
+<div class="w-16 h-16 rounded-lg bg-surface-container overflow-hidden flex-shrink-0">
+<img alt="Bamboo Basket Craft" class="w-full h-full object-cover" data-alt="Artisanal bamboo basket hand-carved by local Lombok craftsmen, showing natural textures and organic curves." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBfNPgkEAfW9xruPsoSL1LI05P1etmNxnPg0H6dODxAleVTZKIvdzhDAwLMgLf5zjUBnw64JOeK_xgMDc7NbCgOrOIxmpWmcctqrDwMnI4MS7mh1849eXyK1ok63EnqNJRjBKAy0DavtNKTIXhCBDvNOlyTmD0yaeK5gemSbiuZCLcE0iM03toBzgi503LnM8M-viuFFOCeYbeB4q00o1zyXP86TssUzMdVeDfWAG-U3oCQ2v14PDWGl35V4ZDKzjionQfP2-oNJg"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-primary line-clamp-1">Anyaman Bambu Senggigi</h4>
+<p class="text-label-md text-on-surface-variant">1 x Rp 35.000</p>
+</div>
+</div>
+<hr class="border-slate-100 my-4"/>
+<div class="space-y-2">
+<div class="flex justify-between text-body-md">
+<span class="text-on-surface-variant">Subtotal</span>
+<span class="text-primary">Rp 455.000</span>
+</div>
+<div class="flex justify-between text-body-md">
+<span class="text-on-surface-variant">Biaya Layanan</span>
+<span class="text-primary">Rp 3.000</span>
+</div>
+<div class="flex justify-between items-center pt-2 mt-2 border-t border-slate-100">
+<span class="font-bold text-primary">Total Pembayaran</span>
+<span class="text-headline-md font-bold text-primary">Rp 458.000</span>
+</div>
+</div>
+</div>
+<div class="p-6 bg-surface-container-low rounded-b-xl">
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-primary-container transition-colors shadow-lg shadow-primary/10">
+<span class="material-symbols-outlined">verified_user</span>
+                            Cek Status Pembayaran
+                        </button>
+<p class="text-center text-[12px] text-on-surface-variant mt-3 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+                            Pembayaran Terenkripsi &amp; Aman
+                        </p>
+</div>
+</section>
+<section class="bg-primary/5 p-6 rounded-xl border border-primary/10">
+<h3 class="font-bold text-primary mb-2">Butuh Bantuan?</h3>
+<p class="text-on-surface-variant text-label-md mb-4">Tim dukungan Lokal Brend siap membantu kendala transaksi Anda 24/7.</p>
+<button class="text-primary font-bold text-label-md flex items-center gap-1 hover:underline">
+                        Hubungi WhatsApp Admin
+                        <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</section>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-6 bg-white/95 dark:bg-slate-900/95 border-t border-slate-100 rounded-t-2xl z-50 shadow-[0_-4px_20px_rgba(0,74,153,0.08)]">
+<a class="flex flex-col items-center justify-center text-slate-400 font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider text-[11px] active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+            Beranda
+        </a>
+<a class="flex flex-col items-center justify-center text-slate-400 font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider text-[11px] active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+            Marketplace
+        </a>
+<a class="flex flex-col items-center justify-center text-slate-400 font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider text-[11px] active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+            Keranjang
+        </a>
+<a class="flex flex-col items-center justify-center text-blue-900 relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-blue-900 after:rounded-full font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider text-[11px] active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+            Payment
+        </a>
+<a class="flex flex-col items-center justify-center text-slate-400 font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider text-[11px] active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+            About
+        </a>
+</nav>
+</body></html>

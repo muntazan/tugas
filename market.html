@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f9f9ff",
+                    "primary": "#00346f",
+                    "tertiary": "#003c3c",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#76d6d5",
+                    "tertiary-fixed": "#93f2f2",
+                    "surface-container": "#e7eeff",
+                    "inverse-on-surface": "#ecf1ff",
+                    "primary-fixed": "#d7e2ff",
+                    "on-secondary-fixed": "#2a1700",
+                    "on-tertiary-container": "#6ccbcb",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#f6bc73",
+                    "on-secondary-fixed-variant": "#653e00",
+                    "on-tertiary-fixed-variant": "#004f4f",
+                    "secondary-container": "#ffc47b",
+                    "surface-container-high": "#dee8ff",
+                    "primary-fixed-dim": "#abc7ff",
+                    "on-tertiary-fixed": "#002020",
+                    "secondary": "#815516",
+                    "outline-variant": "#c2c6d3",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#255dad",
+                    "on-primary-container": "#9bbdff",
+                    "surface-bright": "#f9f9ff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#00458f",
+                    "on-secondary-container": "#794f10",
+                    "secondary-fixed": "#ffddb7",
+                    "surface-container-low": "#f0f3ff",
+                    "surface-variant": "#d8e3fb",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#001b3f",
+                    "outline": "#737783",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#005555",
+                    "primary-container": "#004a99",
+                    "surface-dim": "#cfdaf2",
+                    "inverse-surface": "#263143",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#111c2d",
+                    "on-background": "#111c2d",
+                    "inverse-primary": "#abc7ff",
+                    "error-container": "#ffdad6",
+                    "background": "#f9f9ff",
+                    "on-surface-variant": "#424751",
+                    "surface-container-highest": "#d8e3fb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "40px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-xl": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tenun-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='%2300346f' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-background min-h-screen pb-24 tenun-pattern">
+<!-- TopAppBar -->
+<header class="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-100 dark:border-slate-800 shadow-sm shadow-blue-900/5 fixed top-0 z-50 w-full">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-7xl mx-auto font-['Plus_Jakarta_Sans'] antialiased">
+<div class="text-xl font-extrabold tracking-tight text-blue-900 dark:text-white">
+                Lokal Brend
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-800 transition-colors duration-200" href="#">Beranda</a>
+<a class="text-blue-900 dark:text-blue-400 font-semibold hover:text-blue-800 transition-colors duration-200" href="#">Marketplace</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-800 transition-colors duration-200" href="#">Keranjang</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-800 transition-colors duration-200" href="#">Payment</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-800 transition-colors duration-200" href="#">About</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="p-2 text-blue-900 dark:text-blue-400 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-blue-900 dark:text-blue-400 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-24 pb-12">
+<!-- Hero & Filter Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h1 class="font-headline-xl text-primary mb-2">Warisan Sasak</h1>
+<p class="text-body-lg text-on-surface-variant max-w-2xl">Jelajahi kerajinan autentik dari jantung Pulau Lombok, mendukung UMKM lokal dengan kualitas butik internasional.</p>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-label-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+                        Filter
+                    </button>
+</div>
+</div>
+<!-- Categories Chips -->
+<div class="flex flex-wrap gap-3 mt-8">
+<span class="px-4 py-1.5 rounded-full bg-primary text-on-primary font-label-md cursor-pointer">Semua</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container border border-outline-variant text-on-surface-variant font-label-md hover:bg-primary-fixed transition-colors cursor-pointer">Tenun Sasak</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container border border-outline-variant text-on-surface-variant font-label-md hover:bg-primary-fixed transition-colors cursor-pointer">Kopi Rinjani</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container border border-outline-variant text-on-surface-variant font-label-md hover:bg-primary-fixed transition-colors cursor-pointer">Anyaman Ketak</span>
+<span class="px-4 py-1.5 rounded-full bg-surface-container border border-outline-variant text-on-surface-variant font-label-md hover:bg-primary-fixed transition-colors cursor-pointer">Gerabah Banyumulek</span>
+</div>
+</section>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,74,153,0.05)] border border-slate-100 group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="close-up of traditional indigo blue and earth tone Tenun Sasak textile with intricate geometric patterns handcrafted in Lombok" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLkNL1YfOMgSynQrK3GUERcLGLOfqSuoSNdt-KaEoyQUeRtE_Akq5q-qKXboBLf3Pm54PFfx6ynRbZAJgJHpNX_VmyuJE2hd7eiAxuTFdDkNx7dl8IhKTe6xKvgfZj5MECoX1Bs2dBatQ9GKhRTHa9LIQRsN4Wy5QvSSsRvtN8gToHvOIy1TB1dQFqDUYSn2w1Ub4YXD0rgv1dEKlW_GodU7sHjTzQ4BVGv7JNo1kfsmSSAyMqTV4TwtkzVjvCbHyNPPKMtmaJw08"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[12px] font-bold rounded-full uppercase tracking-tight">UMKM Desa Sukarara</span>
+</div>
+</div>
+<div class="p-5">
+<h3 class="font-headline-md text-on-surface mb-1 truncate">Tenun Songket Rangrang</h3>
+<p class="text-label-md text-on-surface-variant mb-4">Pewarna Alami, 100% Katun</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-primary font-bold text-lg">Rp 850.000</span>
+<button class="p-2 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-all active:scale-90">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,74,153,0.05)] border border-slate-100 group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="premium dark roast coffee beans in a rustic wooden bowl on a textured stone surface with warm sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf6-UfxSnOCUpxfX2_7b8POJpLFnw2BvZd9UuuY_Sw_77XcLxdnii6AFK1aVF4dBcSr4GE5WBIlIzVp5WgDwbQJCr7aVN1va3d9-bjlFQuNERGOf3fG20Vmw9cgt7Ty3RJrD9bcCjp-LgCu7r4W0jGhRw2BvVgpMjzLYF_qK-a-Vd_C7mkRcNBYLVRdx5TrCF9pTowBX6zNQJbcCSc-gpdBhTgLld7lWCEu0W8WX7aiV376dFlhQ7KQaLv6SJyqIkuxPza_3-6dWo"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[12px] font-bold rounded-full uppercase tracking-tight">UMKM Desa Sembalun</span>
+</div>
+</div>
+<div class="p-5">
+<h3 class="font-headline-md text-on-surface mb-1 truncate">Kopi Arabika Rinjani</h3>
+<p class="text-label-md text-on-surface-variant mb-4">Single Origin, 250g Whole Bean</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-primary font-bold text-lg">Rp 125.000</span>
+<button class="p-2 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-all active:scale-90">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,74,153,0.05)] border border-slate-100 group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="artisanal hand-woven Ketak grass baskets in various shapes and sizes arranged on a minimalist white shelf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmm-vP2qXVthNMJbzGLqWxkrfmeEp-UeBfw7oeYz6JohL02D7j0WYIxQHthpCcHhGIe0FU3HyAZ6pyoGIE0PKCkch9lIrXiOcl9JVQyT-sZ3C8N8ZhiAZgCsA0tET3a3Qv9ZSrC2Tl51-gxMW9z9J0O-193h6dy9KnCNHTWSBvf4rrfecD_A4yGviq1IWuhCQvKV9u6RlC22FjuNPVlb3znQbvk5QD4ja_j_HoBjD1tmd4t6MU4srk7qS_rjMz6N_rr4r4jZN288Q"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[12px] font-bold rounded-full uppercase tracking-tight">UMKM Desa Beleka</span>
+</div>
+</div>
+<div class="p-5">
+<h3 class="font-headline-md text-on-surface mb-1 truncate">Tas Anyaman Ketak</h3>
+<p class="text-label-md text-on-surface-variant mb-4">Eco-friendly, Handmade</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-primary font-bold text-lg">Rp 320.000</span>
+<button class="p-2 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-all active:scale-90">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,74,153,0.05)] border border-slate-100 group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="earthenware pottery and ceramic vases with organic textures and natural clay finish in a sunny studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfhiKLv1RYMz1Dd8z5BvXaWxFloJOesDKZBDPACkXhG8x_BcsgHI8UhSYr0z-zlUBIeDZppf4mXu9-46AxJ5UA_j4HkSAtNz__rqGxU4ceqkBQY0lhdTP_MPvhmLfEK-h8MBeLf2E32Lwceb6a3XVIS-WvctKIp6SyRtW4_LtW_orBsVDVwYKqwU_6CIWaOdAiU0-98b-coiU3U6XZekxYbQcVl40IiihK41by0GwLCK0520EtCakxKWfeMhnAX6U06HyCOSnxn4g"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[12px] font-bold rounded-full uppercase tracking-tight">UMKM Banyumulek</span>
+</div>
+</div>
+<div class="p-5">
+<h3 class="font-headline-md text-on-surface mb-1 truncate">Kendi Maling Seramik</h3>
+<p class="text-label-md text-on-surface-variant mb-4">Gerabah Tradisional Lombok</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-primary font-bold text-lg">Rp 210.000</span>
+<button class="p-2 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-all active:scale-90">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,74,153,0.05)] border border-slate-100 group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="intricately carved dark wood decorative mask with traditional sasak patterns and motifs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVJsGRnXwVDyDWnnvhasGdDsDdi1PvIpZ8aeh4siBrtQSh6Hfm_6ty_BjQ_ZOpMAMlg-lOD3ce5J8j9Bqk8XVs1nkKiv8AnEw39gvVhCp57RMmC-J1iUNU4GoSRizDk1uBveQA4thV8sIIaAyIpmFJ6FMTeSVdOpcWJvYtIXFKM7oghJ0yg2mfXLSOU0v4KPTGGej_KH_PvkVMzAwsH9lHWxdfNBgCOcjqvMemHer69eapcG-vJpuzauhmE4ebbsfF2cCqjyMMCBY"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[12px] font-bold rounded-full uppercase tracking-tight">UMKM Desa Senaru</span>
+</div>
+</div>
+<div class="p-5">
+<h3 class="font-headline-md text-on-surface mb-1 truncate">Patung Ukir Kayu</h3>
+<p class="text-label-md text-on-surface-variant mb-4">Kayu Mahoni Berkualitas</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-primary font-bold text-lg">Rp 450.000</span>
+<button class="p-2 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-all active:scale-90">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,74,153,0.05)] border border-slate-100 group">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="colorful handwoven beaded jewelry and necklaces with bohemian style on a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5wrjjzgPetqPRCLdDHnqg0KuN80k995O8q80AirQcWeA91Xz1n8Im4mWpQEdY3Vq0n-tGLlnbBy_DIf_1ste9vlhtCK78nUc8iNfQ8Kz9pTCtiGBOzeWRfojIVJZd2kzuoXl-SPyVIUTgGTawdgCwFugYo3TfAXoaamvP5X9CUZbi0ba-fDUpsCBuX6rdoS9TNMd7Vr1Eq0EdBg235JCECCG88mvEbsCeewYwMkt2dN3ZzSo_NPneMWXPEykKX6fCgdbfjzyCwM0"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[12px] font-bold rounded-full uppercase tracking-tight">UMKM Mataram City</span>
+</div>
+</div>
+<div class="p-5">
+<h3 class="font-headline-md text-on-surface mb-1 truncate">Kalung Mutiara Lombok</h3>
+<p class="text-label-md text-on-surface-variant mb-4">Mutiara Air Laut Grade A</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-primary font-bold text-lg">Rp 1.200.000</span>
+<button class="p-2 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-all active:scale-90">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bento Grid Featured Item -->
+<div class="lg:col-span-2 bg-primary rounded-xl overflow-hidden shadow-xl flex flex-col md:flex-row items-stretch border border-primary-container relative">
+<div class="md:w-1/2 p-8 flex flex-col justify-center text-on-primary z-10">
+<span class="text-secondary-fixed text-sm font-bold uppercase tracking-[2px] mb-4">Sorotan Pekan Ini</span>
+<h2 class="font-headline-lg mb-4 text-white">Tenun Ikat Eksklusif "Rinjani Peak"</h2>
+<p class="text-body-md text-primary-fixed-dim mb-8">Karya masterweaver Desa Pringgasela, menggunakan teknik ikat ganda yang memakan waktu pembuatan 3 bulan.</p>
+<button class="px-8 py-3 bg-secondary text-on-secondary font-bold rounded-lg self-start hover:bg-secondary-fixed-dim transition-colors active:scale-95">
+                        Lihat Produk Premium
+                    </button>
+</div>
+<div class="md:w-1/2 h-64 md:h-auto relative">
+<img class="w-full h-full object-cover opacity-60" data-alt="breathtaking aerial view of Mount Rinjani crater lake Segara Anak at sunrise with golden reflections on water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALvgWxTs38FfntOs0smFpGx1OOp4G5PDFr5Twr4XIkPfTkIYgw3tu5sbGcUM_MmXdjlBO5hqY8x1oYLdXDOkw2Lgv2pIzAxCpDmnTadsqUl2aL0_YZXMa0AI0GZ9Tvsi1v0-uNJn2t4hG-WZIHC-EUq2U8KKknbotVmCQilmewBdojdKNppNzlKzZ9txE9v6krzFw_hTXgQnXVKnF0oMYFiKBAXy_IFdGx3qG397rifUAXe-Y7kl_b-TTc0VqiozjHdsxy7sF1BQU"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/40 to-transparent"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-6 bg-white/95 dark:bg-slate-900/95 border-t border-slate-100 dark:border-slate-800 shadow-[0_-4px_20px_rgba(0,74,153,0.08)] z-50">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-700 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[11px] font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-900 dark:text-blue-300 relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-blue-900 after:rounded-full active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="text-[11px] font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider">Marketplace</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-700 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-[11px] font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider">Keranjang</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-700 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[11px] font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider">Payment</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-700 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">info</span>
+<span class="text-[11px] font-semibold font-['Plus_Jakarta_Sans'] uppercase tracking-wider">About</span>
+</a>
+</nav>
+<!-- Contextual FAB -->
+<button class="fixed bottom-24 right-6 md:bottom-10 md:right-10 w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center hover:scale-110 active:scale-90 transition-all z-40">
+<span class="material-symbols-outlined">search</span>
+</button>
+</body></html>
